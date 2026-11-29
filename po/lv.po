@@ -44,7 +44,7 @@ msgstr "Rokasgrāmatas lapa"
 
 #: src/appfinder-actions.c:182
 msgid "Open in file manager"
-msgstr "Atvērt failu pārvaldniekā"
+msgstr "Atvērt datņu pārvaldniekā"
 
 #: src/appfinder-category-model.c:153
 msgid "All Applications"
@@ -68,7 +68,7 @@ msgstr "Kategorijas"
 
 #: src/appfinder-model.c:708
 msgid "Filename"
-msgstr "Faila nosaukums"
+msgstr "Datnes nosaukums"
 
 #: src/appfinder-model.c:2693
 msgid "Application or action has no command"
@@ -145,7 +145,7 @@ msgstr "Apstiprināt"
 msgid ""
 "This will permanently remove the custom desktop file from your home "
 "directory."
-msgstr "Pielāgotais .desktop fails tiks neatgriezeniski noņemts no jūsu mājas mapes."
+msgstr "Pielāgotā .desktop datne tiks neatgriezeniski noņemta no jūsu mājas mapes."
 
 #: src/appfinder-window.c:1052
 #, c-format
@@ -154,7 +154,7 @@ msgstr "Vai tiešām vēlaties atjaunot „%s” sākotnējo stāvokli?"
 
 #: src/appfinder-window.c:1062
 msgid "Failed to remove desktop file"
-msgstr "Neizdevās noņemt .desktop failu"
+msgstr "Neizdevās noņemt .desktop datni"
 
 #. I18N: the first %s will be replace with users' applications directory, the
 #. * second with Hidden=true
@@ -163,7 +163,7 @@ msgstr "Neizdevās noņemt .desktop failu"
 msgid ""
 "To unhide the item you have to manually remove the desktop file from \"%s\" "
 "or open the file in the same directory and remove the line \"%s\"."
-msgstr "Lai vienumu vairs neslēptu, pašrocīgi noņemiet .desktop failu no „%s” vai atveriet failu tajā pašā mapē un izdzēsiet rindu „%s”."
+msgstr "Lai vienumu vairs neslēptu, pašrocīgi noņemiet .desktop datni no „%s” vai atveriet datni tajā pašā mapē un izdzēsiet rindu „%s”."
 
 #: src/appfinder-window.c:1100 src/appfinder-window.c:1333
 msgid "_Hide"
@@ -188,7 +188,7 @@ msgstr "_Rediģēt"
 
 #: src/appfinder-window.c:1318
 msgid "_Revert"
-msgstr "_Atjaunot sākotnējo"
+msgstr "_Atgriezt"
 
 #: src/main.c:65
 msgid "Start in collapsed mode"
