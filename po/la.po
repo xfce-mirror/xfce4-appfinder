@@ -84,7 +84,7 @@ msgstr "P_urgā"
 
 #: src/appfinder-preferences.c:316
 msgid "This will permanently clear the custom command history."
-msgstr "Hoc historiam mandātōrum ab ūsōre dēfīnītōrum perpetuō purgābit."
+msgstr "Hoc historiam mandātōrum ad arbitrium perpetuō purgābit."
 
 #: src/appfinder-preferences.c:317
 msgid "Are you sure you want to clear the command history?"
@@ -104,7 +104,7 @@ msgstr "_Dēlē"
 
 #: src/appfinder-preferences.c:451
 msgid "The custom action will be deleted permanently."
-msgstr "Āctiō ā tē creāta in perpetuum dēlēbitur."
+msgstr "Āctiō ad arbitrium in perpetuum dēlēbitur."
 
 #: src/appfinder-preferences.c:452
 #, c-format
@@ -123,7 +123,7 @@ msgstr "Alternā modum vīsūs"
 
 #: src/appfinder-window.c:381
 msgid "_Preferences"
-msgstr "_Praefērentiae"
+msgstr "_Optionēs"
 
 #: src/appfinder-window.c:392 src/appfinder-window.c:1287
 msgid "La_unch"
@@ -141,7 +141,7 @@ msgstr "Cōnfīrmā"
 msgid ""
 "This will permanently remove the custom desktop file from your home "
 "directory."
-msgstr "Hoc plicam mēnsae ā tē creātam ex directōriō domesticō in perpetuum removēbit."
+msgstr "Hoc plicam mēnsae ad arbitrium ex directōriō domesticō in perpetuum removēbit."
 
 #: src/appfinder-window.c:1052
 #, c-format
@@ -159,7 +159,7 @@ msgstr "Plica mēnsae removērī nōn potuit"
 msgid ""
 "To unhide the item you have to manually remove the desktop file from \"%s\" "
 "or open the file in the same directory and remove the line \"%s\"."
-msgstr "Ut rem iterum ostendās, plicam mēnsae ex \"%s\" manū removēre dēbēs aut plicam in eōdem directōriō aperīre et lineam \"%s\" dēlēre."
+msgstr "Ut rem iterum ostendās, plicam mēnsae ex \"%s\" manū removēre dēbēs aut plicam in eōdem directōriō aperīre et līneam \"%s\" dēlēre."
 
 #: src/appfinder-window.c:1100 src/appfinder-window.c:1333
 msgid "_Hide"
@@ -208,7 +208,7 @@ msgstr "Nōlī cōnārī officiō D-Bus ūtī aut officium D-Bus fierī"
 
 #: src/main.c:70
 msgid "Toggle window visibility of background service"
-msgstr "Alternā vīsibilitātem fenestrae officiī in occultō operantis"
+msgstr "Ostende aut cēlā fenestram officiī in occultō operantis"
 
 #: src/main.c:71
 msgid "Run in daemon mode"
@@ -274,7 +274,7 @@ msgstr "Au_xilium"
 
 #: src/appfinder-preferences.glade:167
 msgid "Remember last _selected category"
-msgstr "Mementō catēgoriae novissimē _sēlēctae"
+msgstr "Mementō catēgorīae novissimē _sēlēctae"
 
 #: src/appfinder-preferences.glade:183
 msgid "Always c_enter the window"
@@ -290,7 +290,7 @@ msgstr "Claude _fenestram cum iam nōn āctuōsa est"
 
 #: src/appfinder-preferences.glade:206
 msgid "When the focus is lost to another window, appfinder should be closed."
-msgstr "Cum alia fenestra āctuōsa fit, Appfinder claudī dēbet."
+msgstr "Cum alia fenestra āctuōsa fit, Quaesītor claudī dēbet."
 
 #: src/appfinder-preferences.glade:219
 msgid "Keep running _instance in the background"
@@ -301,7 +301,7 @@ msgid ""
 "Instead of quitting the application when the last window is closed, keep a "
 "running instance to speed up opening new windows. You might want to disable "
 "this to reduce memory usage."
-msgstr "Potius quam applicātiōnem claudās, cum ultima fenestra clauditur, exemplar operāns servā, ut novās fenestrās celerius aperīre possīs. Fortasse hanc optiōnem vetāre velīs, ut minōre memoriā ūtāris."
+msgstr "Cum ultima fenestra clauditur, applicātiō operārī pergit. Ita novās fenestrās celerius aperīre potes.Sī haec optiō nōn est āctīva, applicātiō minōre memoriā ūtī potest."
 
 #: src/appfinder-preferences.glade:237
 msgid "Single window"
@@ -315,21 +315,21 @@ msgstr "Cum exemplar in occultō operātur, ūnam tantum fenestram eōdem tempor
 
 #: src/appfinder-preferences.glade:255
 msgid "Sort recently used items first"
-msgstr "Rēs nūper adhibitās prīmō locō dīgere"
+msgstr "Pōne rēs nūper adhibitās prīmō locō"
 
 #: src/appfinder-preferences.glade:260
 msgid ""
 "Order items, such that items that are most recently used are always on the "
 "top."
-msgstr "Dīgere rēs ita ut rēs novissimē adhibitae semper in summā parte sint."
+msgstr "Ōrdinā rēs ita ut rēs novissimē adhibitae semper in summā parte sint."
 
 #: src/appfinder-preferences.glade:272
 msgid "Single-click selects and launches items"
-msgstr "Sī semel clic facis, rēs sēliguntur et initiāntur"
+msgstr "Sī semel cliccās, rem sēligis et incipis."
 
 #: src/appfinder-preferences.glade:277
 msgid "Items are selected and launched with only a single-click."
-msgstr "Rēs sēliguntur et initiāntur, sī semel tantum clic facis."
+msgstr "Rem sēligere et incipere potes, sī semel tantum cliccās."
 
 #: src/appfinder-preferences.glade:295
 msgid "Behaviour"
@@ -341,11 +341,11 @@ msgstr "_Rēs ut īconēs ostende"
 
 #: src/appfinder-preferences.glade:345
 msgid "Text besi_de icons"
-msgstr "Textus iu_xta iconēs"
+msgstr "Textus iu_xta īconēs"
 
 #: src/appfinder-preferences.glade:363
 msgid "Ite_m icon size:"
-msgstr "Magnitūdō īconis reī:"
+msgstr "Magnitūdō īcon_is reī:"
 
 #: src/appfinder-preferences.glade:377
 msgid "Hide category pane"
@@ -357,7 +357,7 @@ msgstr "Cēlā tabulam catēgoriārum et ostende omnēs applicātiōnēs."
 
 #: src/appfinder-preferences.glade:399
 msgid "Categ_ory icon size:"
-msgstr "Magnitūdō īconum catēgoriārum:"
+msgstr "Magnitūdō īconum _catēgoriārum:"
 
 #: src/appfinder-preferences.glade:453
 msgid "Hide window decorations"
@@ -377,7 +377,7 @@ msgstr "Aspectus"
 
 #: src/appfinder-preferences.glade:527
 msgid "C_lear Custom Command History"
-msgstr "_Purgā historiam mandātōrum ab ūsōre dēfīnītōrum"
+msgstr "_Purgā historiam mandātōrum ad arbitrium"
 
 #: src/appfinder-preferences.glade:539
 msgid "Clear _Recently Used Items History"
@@ -393,7 +393,7 @@ msgstr "_Generālis"
 
 #: src/appfinder-preferences.glade:598
 msgid "Custom actions are only available in collapsed mode."
-msgstr "Āctiōnēs ā tē creātae tantum in modō contractō adhibērī possunt."
+msgstr "Āctiōnēs ad arbitrium tantum in modō contractō adhibērī possunt."
 
 #: src/appfinder-preferences.glade:659
 msgid "Pattern"
@@ -401,7 +401,7 @@ msgstr "Fōrma"
 
 #: src/appfinder-preferences.glade:695
 msgid "Add a new custom action."
-msgstr "Adde novam āctiōnem tuam."
+msgstr "Adde novam āctiōnem ad arbitrium."
 
 #: src/appfinder-preferences.glade:716
 msgid "Remove the currently selected action."
@@ -437,7 +437,7 @@ msgstr "_Servā textum congruentem in historiā mandātōrum"
 
 #: src/appfinder-preferences.glade:914
 msgid "Custom _Actions"
-msgstr "_Āctiōnēs ā tē creātae"
+msgstr "_Āctiōnēs ad arbitrium"
 
 #: data/xfce4-appfinder.desktop.in:11
 msgid "Find and launch applications installed on your system"
@@ -472,4 +472,4 @@ msgid ""
 "on your system and quickly execute commands. It can also be used to quickly "
 "add launchers to the Xfce Panel by dragging an item from the view and drop "
 "it on the panel."
-msgstr "Quaesītor applicātiōnum est apparātus ad applicātiōnēs in systemate tuō īnstallātās quaerendās et incipiendās atque ad mandāta celeriter exsequenda. Etiam ad iaculātōrēs celeriter addendōs ad tabulam Xfce adhibērī potest, rem trahendō et in ltabulā dēpōnendō."
+msgstr "Quaesītor applicātiōnum tibi permittit applicātiōnēs in systemate tuō īnstallātās quaerere et incipere atque mandāta celeriter exsequī.Iaculātōrēs quoque ad tabulam Xfce celeriter addere potes. Trahe rem et in tabulā dēpōne."
