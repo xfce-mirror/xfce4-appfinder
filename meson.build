@@ -1,7 +1,7 @@
 project(
   'xfce4-appfinder',
   'c',
-  version : '4.21.1-dev',
+  version : '4.21.2',
   license : 'GPL-2.0-or-later',
   meson_version : '>= 0.61.0',
   default_options : ['c_std=gnu11', 'buildtype=debugoptimized', 'warning_level=2']
@@ -136,4 +136,3 @@ xfce_revision_h = vcs_tag(
 subdir('po')
 subdir('data')
 subdir('src')
-

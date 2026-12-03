@@ -1,3 +1,23 @@
+4.21.2 (2026-12-03)
+======
+- I18n: Update po/LINGUAS list
+- gobject-linter: Fix g_error_leak
+- gobject-linter: Fix use_g_source_once
+- gobject-linter: Fix use_g_set_str
+- gobject-linter: Fix unnecessary_null_check
+- gobject-linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix use_g_string_free_and_steal
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix use_g_steal_pointer
+- build: Bump requirements for Xfce 4.22
+- Restore geometry hints
+- Remove G_GNUC_CONST
+- Use tab key to circulate the apps list (#87)
+- I18n: Update po/LINGUAS list
+- Translation Updates:
+  Basque, Czech, Dutch, English (United Kingdom), Greek, Hungarian,
+  Korean, Lao, Latin, Latvian, Russian, Slovak, Slovenian, Spanish
+
 4.21.1 (2026-03-29)
 ======
 - Rename bookmarks to favorites
