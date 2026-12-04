@@ -3224,14 +3224,14 @@ xfce_appfinder_model_fuzzy_match (const gchar *source,
                                   const gchar *token)
 {
     static gchar *previous_token = NULL;
-    static GSList *patterns = NULL;
+    static GSList *regexes = NULL;
     const guint token_size = strlen (token);
     GSList *li;
 
     if (token_size == 0)
         return TRUE;
 
-    /* if the token has changed, recreate the patterns */
+    /* Compile once per token, not once per candidate row. */
     if (g_strcmp0 (token, previous_token) != 0)
       {
         guint index;
@@ -3242,11 +3242,12 @@ xfce_appfinder_model_fuzzy_match (const gchar *source,
         gchar cmd_part [cmd_part_size];
         gchar *param_part;
         gboolean contain_uppercase = FALSE;
+        GRegex *regex;
 
-        APPFINDER_DEBUG ("Fuzzy match: token changed, recreating patterns");
+        APPFINDER_DEBUG ("Fuzzy match: token changed, compiling patterns");
 
         g_set_str (&previous_token, token);
-        g_clear_slist (&patterns, g_free);
+        g_clear_slist (&regexes, (GDestroyNotify) g_regex_unref);
 
         for (index = 1; index <= token_size; index++)
           {
@@ -3267,19 +3268,23 @@ xfce_appfinder_model_fuzzy_match (const gchar *source,
             g_sprintf (pattern, ".*%s *.*%s%s.*", cmd_part,
                        (contain_uppercase) ? "(?-i)" : "(?i)",
                        token + index);
-            patterns = g_slist_append (patterns, g_strdup (pattern));
-          APPFINDER_DEBUG ("    %s", pattern);
+            /* Invalid patterns still count as non-matches. */
+            regex = g_regex_new (pattern, 0, 0, NULL);
+            if (regex != NULL)
+              regexes = g_slist_prepend (regexes, regex);
+            APPFINDER_DEBUG ("    %s", pattern);
           }
+        regexes = g_slist_reverse (regexes);
       }
 
-    for (li = patterns; li != NULL; li = li->next)
+    for (li = regexes; li != NULL; li = li->next)
       {
-        gchar *pattern = li->data;
-        if (g_regex_match_simple (pattern, source, 0, 0))
-        {
-          APPFINDER_DEBUG ("Fuzzy match: regexp=%s ; source=%s", pattern, source);
-          return TRUE;
-        }
+        GRegex *regex = li->data;
+        if (g_regex_match (regex, source, 0, NULL))
+          {
+            APPFINDER_DEBUG ("Fuzzy match: regexp=%s ; source=%s", g_regex_get_pattern (regex), source);
+            return TRUE;
+          }
       }
 
     return FALSE;
