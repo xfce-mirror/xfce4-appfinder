@@ -1,3 +1,9 @@
+4.21.3 (2026-12-15)
+======
+- fuzzy search: Cache compiled patterns
+- Translation Updates:
+  Latvian
+
 4.21.2 (2026-12-03)
 ======
 - I18n: Update po/LINGUAS list
