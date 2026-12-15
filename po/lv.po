@@ -234,7 +234,7 @@ msgstr "Lūdzu, ziņojiet par kļūdām <%s>."
 
 #: src/appfinder-preferences.glade:13
 msgid "Prefix"
-msgstr "Priedēklis"
+msgstr "Prefikss"
 
 #: src/appfinder-preferences.glade:16
 msgid "Regular Expression"
@@ -417,7 +417,7 @@ msgid ""
 "If the type is set to prefix, %s will be replaced with the string after the "
 "pattern, %S with the complete entry text. For regular expressions you can "
 "use \\0 and \\<num>."
-msgstr "Ja tips iestatīts uz „Priedēklis”, %s tiks aizstāts ar virkni aiz šablona, %S — ar visu ievadīto tekstu. Regulārajās izteiksmēs var izmantot \\0 un \\<num>."
+msgstr "Ja tips iestatīts uz „Prefikss”, %s tiks aizstāts ar virkni aiz šablona, %S — ar visu ievadīto tekstu. Regulārajās izteiksmēs var izmantot \\0 un \\<num>."
 
 #: src/appfinder-preferences.glade:805
 msgid "_Name:"
