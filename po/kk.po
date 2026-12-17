@@ -21,7 +21,7 @@ msgstr ""
 #. close all windows and quit
 #: src/appfinder-gdbus.c:95
 msgid "Forced to quit"
-msgstr "Шығуға мәжбүрленген"
+msgstr "Жұмысы мәжбүрлеп тоқтатылды"
 
 #: src/appfinder-actions.c:158
 msgid "Open URI"
@@ -33,15 +33,15 @@ msgstr "Терминал командасы"
 
 #: src/appfinder-actions.c:170
 msgid "Wikipedia search"
-msgstr "Википедия іздеуі"
+msgstr "Википедиядан іздеу"
 
 #: src/appfinder-actions.c:176
 msgid "Man page"
-msgstr "Man парағы"
+msgstr "man нұсқаулығының беті"
 
 #: src/appfinder-actions.c:182
 msgid "Open in file manager"
-msgstr "Файлдар басқарушысында ашу"
+msgstr "Файл басқарушысында ашу"
 
 #: src/appfinder-category-model.c:153
 msgid "All Applications"
@@ -53,7 +53,7 @@ msgstr "Аты"
 
 #: src/appfinder-model.c:705
 msgid "Comment"
-msgstr "Комментарий"
+msgstr "Түсініктеме"
 
 #: src/appfinder-model.c:706
 msgid "Command"
@@ -65,11 +65,11 @@ msgstr "Санаттар"
 
 #: src/appfinder-model.c:708
 msgid "Filename"
-msgstr "Файл аты"
+msgstr "Файл атауы"
 
 #: src/appfinder-model.c:2693
 msgid "Application or action has no command"
-msgstr "Қолданбада немесе әрекетте команда жоқ"
+msgstr "Қолданба немесе әрекет үшін команда көрсетілмеген"
 
 #: src/appfinder-model.c:3210
 msgid "Commands History"
@@ -77,7 +77,7 @@ msgstr "Командалар тарихы"
 
 #: src/appfinder-model.c:3234
 msgid "Favorites"
-msgstr "Таңдамалы"
+msgstr "Таңдаулылар"
 
 #: src/appfinder-preferences.c:315 src/appfinder-preferences.c:336
 msgid "C_lear"
@@ -85,19 +85,19 @@ msgstr "Та_зарту"
 
 #: src/appfinder-preferences.c:316
 msgid "This will permanently clear the custom command history."
-msgstr "Бұл пайдаланушы командалар тарихын өшіреді."
+msgstr "Пайдаланушылық командалар тарихы толығымен тазартылады."
 
 #: src/appfinder-preferences.c:317
 msgid "Are you sure you want to clear the command history?"
-msgstr "Командалар тарихын өшіруді шынымен қалайсыз ба?"
+msgstr "Командалар тарихын тазарту керек пе?"
 
 #: src/appfinder-preferences.c:337
 msgid "This will permanently clear the recent items history."
-msgstr "Бұл жуырдағы элементтер тарихын толықтай өшіреді."
+msgstr "Жуырдағы элементтер тарихы толығымен тазартылады."
 
 #: src/appfinder-preferences.c:338
 msgid "Are you sure you want to clear the recent items history?"
-msgstr "Жуырдағы элементтер тарихын өшіруді шынымен қалайсыз ба?"
+msgstr "Жуырдағы элементтер тарихын тазарту керек пе?"
 
 #: src/appfinder-preferences.c:450
 msgid "_Delete"
@@ -105,22 +105,22 @@ msgstr "Ө_шіру"
 
 #: src/appfinder-preferences.c:451
 msgid "The custom action will be deleted permanently."
-msgstr "Пайдаланушы әрекеті өшіріледі."
+msgstr "Пайдаланушылық әрекет толығымен өшіріледі."
 
 #: src/appfinder-preferences.c:452
 #, c-format
 msgid "Are you sure you want to delete action \"%s\"?"
-msgstr "\"%s\" әрекетін өшіруді шынымен қалайсыз ба?"
+msgstr "«%s» әрекетін өшіру керек пе?"
 
 #: src/appfinder-window.c:247 src/appfinder-preferences.glade:81
 #: data/xfce4-appfinder.desktop.in:10
 #: data/org.xfce.xfce4-appfinder.appdata.xml.in:8
 msgid "Application Finder"
-msgstr "Қолданбаларды табушы"
+msgstr "Қолданбаларды іздеуші"
 
 #: src/appfinder-window.c:300
 msgid "Toggle view mode"
-msgstr "Қарау түрін ауыстыру"
+msgstr "Көрініс режимін ауыстыру"
 
 #: src/appfinder-window.c:381
 msgid "_Preferences"
@@ -128,11 +128,11 @@ msgstr "Ба_птаулар"
 
 #: src/appfinder-window.c:392 src/appfinder-window.c:1287
 msgid "La_unch"
-msgstr "Жө_нелту"
+msgstr "Іске қ_осу"
 
 #: src/appfinder-window.c:1025
 msgid "Failed to launch desktop item editor"
-msgstr "desktop элементтер түзетушісін жөнелту сәтсіз"
+msgstr "Жұмыс үстелі элементтерін өңдегішті іске қосу сәтсіз аяқталды"
 
 #: src/appfinder-window.c:1050
 msgid "Confirm"
@@ -142,16 +142,16 @@ msgstr "Растау"
 msgid ""
 "This will permanently remove the custom desktop file from your home "
 "directory."
-msgstr "Бұл әрекет нәтижесінде үй бумаңыздан өзіңіз жасаған desktop файлы өшіріледі."
+msgstr "Үй бумасындағы пайдаланушылық .desktop файлы толығымен өшіріледі."
 
 #: src/appfinder-window.c:1052
 #, c-format
 msgid "Are you sure you want to revert \"%s\"?"
-msgstr "\"%s\" болдырмауды қалайсыз ба?"
+msgstr "«%s» өзгерістерін кері қайтару керек пе?"
 
 #: src/appfinder-window.c:1062
 msgid "Failed to remove desktop file"
-msgstr "desktop файлын өшіру сәтсіз"
+msgstr ".desktop файлын өшіру сәтсіз аяқталды"
 
 #. I18N: the first %s will be replace with users' applications directory, the
 #. * second with Hidden=true
@@ -160,7 +160,7 @@ msgstr "desktop файлын өшіру сәтсіз"
 msgid ""
 "To unhide the item you have to manually remove the desktop file from \"%s\" "
 "or open the file in the same directory and remove the line \"%s\"."
-msgstr "Жасыруды болдырмау үшін сізге \"%s\" ішінен desktop файлын өшіру немесе файлды дәл сол бумада ашып, \"%s\" жолын өшіру керек."
+msgstr "Элементті қайта көрсету үшін «%s» бумасынан .desktop файлын қолмен өшіріңіз немесе осы бумадағы файлды ашып, «%s» жолын өшіріңіз."
 
 #: src/appfinder-window.c:1100 src/appfinder-window.c:1333
 msgid "_Hide"
@@ -169,15 +169,15 @@ msgstr "Жа_сыру"
 #: src/appfinder-window.c:1101
 #, c-format
 msgid "Are you sure you want to hide \"%s\"?"
-msgstr "\"%s\" жасыруды шынымен қалайсыз ба?"
+msgstr "«%s» элементін жасыру керек пе?"
 
 #: src/appfinder-window.c:1269
 msgid "Remove From Favorites"
-msgstr "Таңдамалылардан өшіру"
+msgstr "Таңдаулылардан өшіру"
 
 #: src/appfinder-window.c:1269
 msgid "Add to Favorites"
-msgstr "Таңдамалыларға қосу"
+msgstr "Таңдаулыларға қосу"
 
 #: src/appfinder-window.c:1301
 msgid "_Edit"
@@ -185,49 +185,49 @@ msgstr "Түз_ету"
 
 #: src/appfinder-window.c:1318
 msgid "_Revert"
-msgstr "Қайта_ру"
+msgstr "Кері қайта_ру"
 
 #: src/main.c:65
 msgid "Start in collapsed mode"
-msgstr "Қайырылған түрде іске қосылу"
+msgstr "Ықшам режимде іске қосу"
 
 #: src/main.c:66
 msgid "Print version information and exit"
-msgstr "Нұсқа ақпаратын шығару мен шығу"
+msgstr "Нұсқа туралы ақпаратты шығарып, жұмысты аяқтау"
 
 #: src/main.c:67
 msgid "Replace the existing service"
-msgstr "Бар қызметті ауыстыру"
+msgstr "Бар қызметті алмастыру"
 
 #: src/main.c:68
 msgid "Quit all instances"
-msgstr "Барлық нұсқалардың жұмысын аяқтау"
+msgstr "Барлық даналардың жұмысын аяқтау"
 
 #: src/main.c:69
 msgid "Do not try to use or become a D-Bus service"
-msgstr "D-Bus қызметін көру не болуды болдырмау"
+msgstr "D-Bus қызметін қолдануға немесе D-Bus қызметі ретінде жұмыс істеуге әрекет жасамау"
 
 #: src/main.c:70
 msgid "Toggle window visibility of background service"
-msgstr "Фон қызметі үшін терезенің көрінуін іске қосу/сөндіру"
+msgstr "Фондық қызмет терезесін көрсету немесе жасыру"
 
 #: src/main.c:71
 msgid "Run in daemon mode"
-msgstr "Қызмет түрінде орындау"
+msgstr "Қызмет режимінде орындау"
 
 #: src/main.c:243
 #, c-format
 msgid "Type \"%s --help\" for usage."
-msgstr "Қолдану ақпараты үшін \"%s --help\" енгізіңіз."
+msgstr "Қолдану туралы ақпаратты көру үшін «%s --help» енгізіңіз."
 
 #: src/main.c:254
 msgid "The Xfce development team. All rights reserved."
-msgstr "Xfce өндіру тобы. Барлық құқықтары қорғалған."
+msgstr "Xfce әзірлеушілер тобы. Барлық құқықтар қорғалған."
 
 #: src/main.c:255
 #, c-format
 msgid "Please report bugs to <%s>."
-msgstr "Ақаулықтар жөнінде хабарласыңыз: <%s>."
+msgstr "Ақаулар туралы <%s> адресіне хабарлаңыз."
 
 #: src/appfinder-preferences.glade:13
 msgid "Prefix"
@@ -283,7 +283,7 @@ msgstr "Тере_зені әрқашан ортаға туралау"
 
 #: src/appfinder-preferences.glade:188
 msgid "Center the window on startup."
-msgstr "Іске қосылғанда, терезені ортаға қарай туралау."
+msgstr "Іске қосылғанда терезені ортаға орналастыру."
 
 #: src/appfinder-preferences.glade:201
 msgid "Close window when _focus is lost"
@@ -291,62 +291,62 @@ msgstr "_Фокус жоғалған кезде терезені жабу"
 
 #: src/appfinder-preferences.glade:206
 msgid "When the focus is lost to another window, appfinder should be closed."
-msgstr "Фокус басқа терезеге ауысқан кезде, қолданбалар табушы жабылу керек."
+msgstr "Фокус басқа терезеге ауысқанда қолданбаларды іздеуші жабылады."
 
 #: src/appfinder-preferences.glade:219
 msgid "Keep running _instance in the background"
-msgstr "Фонда орындалып тұрған қолданбаны ұ_стау"
+msgstr "Қолданбаның бір дана_сын фонда іске қосулы қалдыру"
 
 #: src/appfinder-preferences.glade:224
 msgid ""
 "Instead of quitting the application when the last window is closed, keep a "
 "running instance to speed up opening new windows. You might want to disable "
 "this to reduce memory usage."
-msgstr "Соңғы терезе жабылғаннан кейін қолданбаны жабу орнына жаңа терезелерді ашу жылдамдығын арттыру үшін фонда жұмысты жасау. Жады қолдануды төмендету үшін осыны өшірсеңіз де болады."
+msgstr "Жаңа терезелер жылдам ашылуы үшін соңғы терезе жабылғанда қолданба фонда жұмысын жалғастырады. Жадыны аз пайдалану үшін осы мүмкіндікті сөндіруге болады."
 
 #: src/appfinder-preferences.glade:237
 msgid "Single window"
-msgstr "Дара терезе"
+msgstr "Бір терезе"
 
 #: src/appfinder-preferences.glade:242
 msgid ""
 "When an instance is running in the background, only open one window at a "
 "time."
-msgstr "Қолданба фонда орындалып тұрса, бір уақытта тек бір терезені ашу."
+msgstr "Қолданба фонда жұмыс істеп тұрғанда бір уақытта тек бір терезе ашу."
 
 #: src/appfinder-preferences.glade:255
 msgid "Sort recently used items first"
-msgstr "Жуырда қолданылған нәрселер тізімін сұрыптау"
+msgstr "Жуырда қолданылған элементтерді бірінші көрсету"
 
 #: src/appfinder-preferences.glade:260
 msgid ""
 "Order items, such that items that are most recently used are always on the "
 "top."
-msgstr "Жуырда қолданылған нәрселер тізім басында тұратындай етіп сұрыптау."
+msgstr "Элементтерді ең соңғы қолданылғандары әрқашан тізімнің басында болатындай сұрыптау."
 
 #: src/appfinder-preferences.glade:272
 msgid "Single-click selects and launches items"
-msgstr "Бір шерту нәрселерді таңдайды және орындайды"
+msgstr "Элементтерді бір рет шертіп таңдау және іске қосу"
 
 #: src/appfinder-preferences.glade:277
 msgid "Items are selected and launched with only a single-click."
-msgstr "Нәрселер бір шертумен таңдалады және орындалады."
+msgstr "Элементті таңдап, іске қосу үшін оны бір рет шерту жеткілікті."
 
 #: src/appfinder-preferences.glade:295
 msgid "Behaviour"
-msgstr "Мінез-құлығы"
+msgstr "Жұмыс тәртібі"
 
 #: src/appfinder-preferences.glade:330
 msgid "_View items as icons"
-msgstr "Нәрс_елерді таңбашалар ретінде қарау"
+msgstr "Элем_енттерді таңбашалар түрінде көрсету"
 
 #: src/appfinder-preferences.glade:345
 msgid "Text besi_de icons"
-msgstr "Таң_башалар қасындағы мәтін"
+msgstr "Мәтін таң_башалардың жанында"
 
 #: src/appfinder-preferences.glade:363
 msgid "Ite_m icon size:"
-msgstr "Нәр_се таңбашасы өлшемі:"
+msgstr "Эле_мент таңбашасының өлшемі:"
 
 #: src/appfinder-preferences.glade:377
 msgid "Hide category pane"
@@ -358,31 +358,31 @@ msgstr "Санаттар панелін жасыру және барлық қо�
 
 #: src/appfinder-preferences.glade:399
 msgid "Categ_ory icon size:"
-msgstr "Санат таң_башасы өлшемі:"
+msgstr "Санат таңбаша_сының өлшемі:"
 
 #: src/appfinder-preferences.glade:453
 msgid "Hide window decorations"
-msgstr "Терезе қоршауын жасыру"
+msgstr "Терезенің безендіру элементтерін жасыру"
 
 #: src/appfinder-preferences.glade:458
 msgid "Hide window decorations such as title bar and borders."
-msgstr "Атау жолағы және шекарасы сияқты терезе қоршауын жасыру."
+msgstr "Терезенің атау жолағы мен жиектері сияқты безендіру элементтерін жасыру."
 
 #: src/appfinder-preferences.glade:473
 msgid "Show generic application _names"
-msgstr "Қолданбалардың негізгі а_тауларын көрсету"
+msgstr "Қолданбалардың жалпы а_тауларын көрсету"
 
 #: src/appfinder-preferences.glade:497
 msgid "Appearance"
-msgstr "Сыртқы түрі"
+msgstr "Сыртқы көрініс"
 
 #: src/appfinder-preferences.glade:527
 msgid "C_lear Custom Command History"
-msgstr "Пайдаланушы командалар тар_ихын өшіру"
+msgstr "Пайдаланушылық командалар тар_ихын тазарту"
 
 #: src/appfinder-preferences.glade:539
 msgid "Clear _Recently Used Items History"
-msgstr "Жуы_рда қолданылған элементтер тізімін өшіру"
+msgstr "Жуы_рда қолданылған элементтер тарихын тазарту"
 
 #: src/appfinder-preferences.glade:555
 msgid "History"
@@ -394,19 +394,19 @@ msgstr "Жал_пы"
 
 #: src/appfinder-preferences.glade:598
 msgid "Custom actions are only available in collapsed mode."
-msgstr "Таңдауыңызша әрекеттер тек қайырылған түрде қолжетімді."
+msgstr "Пайдаланушылық әрекеттер тек ықшам режимде қолжетімді."
 
 #: src/appfinder-preferences.glade:659
 msgid "Pattern"
-msgstr "Шаблон"
+msgstr "Өрнек"
 
 #: src/appfinder-preferences.glade:695
 msgid "Add a new custom action."
-msgstr "Жаңа таңдауыңызша әрекетті қосу."
+msgstr "Жаңа пайдаланушылық әрекет қосу."
 
 #: src/appfinder-preferences.glade:716
 msgid "Remove the currently selected action."
-msgstr "Ағымдағы таңдалған әрекетті өшіру."
+msgstr "Таңдалған әрекетті өшіру."
 
 #: src/appfinder-preferences.glade:774
 #, c-format
@@ -414,7 +414,7 @@ msgid ""
 "If the type is set to prefix, %s will be replaced with the string after the "
 "pattern, %S with the complete entry text. For regular expressions you can "
 "use \\0 and \\<num>."
-msgstr "Егер түрі префикске орнатылса, %s орнына шаблоннан кейінгі мәтін қойылады, ал %S жазбаның толық мәтіні болады. Тұрақты өрнектер үшін сіз \\0 пен \\<сан> қолдана аласын."
+msgstr "Префикс түрі таңдалса, %s орнына өрнектен кейінгі жол, ал %S орнына енгізілген мәтін толығымен қойылады. Тұрақты өрнектер үшін \\0 және \\<num> қолдануға болады."
 
 #: src/appfinder-preferences.glade:805
 msgid "_Name:"
@@ -426,7 +426,7 @@ msgstr "Ко_манда:"
 
 #: src/appfinder-preferences.glade:833
 msgid "Patte_rn:"
-msgstr "Шаб_лон:"
+msgstr "Ө_рнек:"
 
 #: src/appfinder-preferences.glade:848
 msgid "_Type:"
@@ -438,11 +438,11 @@ msgstr "Сә_йкестікті командалар тарихында сақт
 
 #: src/appfinder-preferences.glade:914
 msgid "Custom _Actions"
-msgstr "Пайдалану_шы әрекеттері"
+msgstr "Па_йдаланушылық әрекеттер"
 
 #: data/xfce4-appfinder.desktop.in:11
 msgid "Find and launch applications installed on your system"
-msgstr "Жүйеңізде орнатылған қолданбаларды табады және орындайды"
+msgstr "Жүйеде орнатылған қолданбаларды табу және іске қосу"
 
 #: data/xfce4-appfinder.desktop.in:12
 msgid "program;applications;bookmarks;"
@@ -450,22 +450,22 @@ msgstr "бағдарлама;қолданбалар;бетбелгілер;"
 
 #: data/xfce4-run.desktop.in:11
 msgid "Run Program..."
-msgstr "Бағдарламаны жөнелту..."
+msgstr "Бағдарламаны орындау..."
 
 #: data/xfce4-run.desktop.in:12
 msgid "Enter a command you want to launch"
-msgstr "Жөнелткіңіз келетін команданы енгізіңіз"
+msgstr "Орындалатын команданы енгізіңіз"
 
 #: data/xfce4-run.desktop.in:13
 msgid ""
 "run;command;application;program;finder;search;launcher;everything;spotlight;sherlock;applesearch;unity"
 " dash;krunner;synapse;ulauncher;launchy;gnome "
 "do;pie;apwal;recoll;alfred;quicksilver;tracker;beagle;kupfer;"
-msgstr "жөнелту;команда;қолданба;бағдарлама;табушы;іздеу;жөнелткіш;барлығы;spotlight;sherlock;applesearch;unity dash;krunner;synapse;ulauncher;launchy;gnome do;pie;apwal;recoll;alfred;quicksilver;tracker;beagle;kupfer;"
+msgstr "орындау;команда;қолданба;бағдарлама;іздеуші;іздеу;іске қосқыш;барлығы;spotlight;sherlock;applesearch;unity dash;krunner;synapse;ulauncher;launchy;gnome do;pie;apwal;recoll;alfred;quicksilver;tracker;beagle;kupfer;"
 
 #: data/org.xfce.xfce4-appfinder.appdata.xml.in:9
 msgid "Application to quickly run applications and commands"
-msgstr "Қолданбалар және командаларды жылдам жөнелтуге арналған қолданба"
+msgstr "Қолданбаларды жылдам іске қосуға және командаларды орындауға арналған қолданба"
 
 #: data/org.xfce.xfce4-appfinder.appdata.xml.in:13
 msgid ""
@@ -473,4 +473,4 @@ msgid ""
 "on your system and quickly execute commands. It can also be used to quickly "
 "add launchers to the Xfce Panel by dragging an item from the view and drop "
 "it on the panel."
-msgstr "Қолданбаларды табушы - бұл жүйеңізде орнатылған қолданбаларды табу және жөнелту, және де командаларды жылдам орындау үшін арналған сайман. Сонымен бірге, оның көмегімен қолданбалар көрінісінен тартып апару арқылы Xfce панеліне жөнелткіштерді қосуға болады."
+msgstr "Қолданбаларды іздеуші — жүйеде орнатылған қолданбаларды тауып, іске қосуға және командаларды жылдам орындауға арналған сайман. Онымен Xfce панеліне іске қосқыштарды да жылдам қосуға болады. Ол үшін элементті көріністен панельге сүйреп апарыңыз."
