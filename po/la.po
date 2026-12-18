@@ -28,7 +28,7 @@ msgstr "Aperī URI"
 
 #: src/appfinder-actions.c:164
 msgid "Terminal command"
-msgstr "Mandātum termināle"
+msgstr "Iussum termināle"
 
 #: src/appfinder-actions.c:170
 msgid "Wikipedia search"
@@ -44,7 +44,7 @@ msgstr "Aperī in administrātōre plicārum"
 
 #: src/appfinder-category-model.c:153
 msgid "All Applications"
-msgstr "Omnēs Applicationēs"
+msgstr "Omnēs applicātiōnēs"
 
 #: src/appfinder-model.c:704 src/appfinder-preferences.glade:647
 msgid "Name"
@@ -56,11 +56,11 @@ msgstr "Commentārium"
 
 #: src/appfinder-model.c:706
 msgid "Command"
-msgstr "Mandātum"
+msgstr "Iussum"
 
 #: src/appfinder-model.c:707
 msgid "Categories"
-msgstr "Catēgorīae"
+msgstr "Catēgoriae"
 
 #: src/appfinder-model.c:708
 msgid "Filename"
@@ -68,11 +68,11 @@ msgstr "Nōmen plicae"
 
 #: src/appfinder-model.c:2693
 msgid "Application or action has no command"
-msgstr "Applicātiō vel āctiō nūllum mandātum habet"
+msgstr "Applicātiō vel āctiō nūllum iussum habet"
 
 #: src/appfinder-model.c:3210
 msgid "Commands History"
-msgstr "Historia mandātōrum"
+msgstr "Historia iussōrum"
 
 #: src/appfinder-model.c:3234
 msgid "Favorites"
@@ -84,11 +84,11 @@ msgstr "P_urgā"
 
 #: src/appfinder-preferences.c:316
 msgid "This will permanently clear the custom command history."
-msgstr "Hoc historiam mandātōrum ad arbitrium perpetuō purgābit."
+msgstr "Hoc historiam iussōrum ad arbitrium perpetuō purgābit."
 
 #: src/appfinder-preferences.c:317
 msgid "Are you sure you want to clear the command history?"
-msgstr "Vīsne certē historiam mandātōrum purgāre?"
+msgstr "Vīsne certē historiam iussōrum purgāre?"
 
 #: src/appfinder-preferences.c:337
 msgid "This will permanently clear the recent items history."
@@ -119,11 +119,11 @@ msgstr "Quaesītor applicātiōnum"
 
 #: src/appfinder-window.c:300
 msgid "Toggle view mode"
-msgstr "Alternā modum vīsūs"
+msgstr "Alternā modum aspectūs"
 
 #: src/appfinder-window.c:381
 msgid "_Preferences"
-msgstr "_Optionēs"
+msgstr "_Optiōnēs"
 
 #: src/appfinder-window.c:392 src/appfinder-window.c:1287
 msgid "La_unch"
@@ -141,7 +141,7 @@ msgstr "Cōnfīrmā"
 msgid ""
 "This will permanently remove the custom desktop file from your home "
 "directory."
-msgstr "Hoc plicam mēnsae ad arbitrium ex directōriō domesticō in perpetuum removēbit."
+msgstr "Hoc plicam mēnsae ad arbitrium ex directōriō domī in perpetuum removēbit."
 
 #: src/appfinder-window.c:1052
 #, c-format
@@ -196,7 +196,7 @@ msgstr "Ostende īnfōrmātiōnem dē versiōne et exī"
 
 #: src/main.c:67
 msgid "Replace the existing service"
-msgstr "Officium iam exsistēns novō commūtā"
+msgstr "Substitue ministerium iam exsistēns"
 
 #: src/main.c:68
 msgid "Quit all instances"
@@ -204,11 +204,11 @@ msgstr "Omnia exemplāria claude"
 
 #: src/main.c:69
 msgid "Do not try to use or become a D-Bus service"
-msgstr "Nōlī cōnārī officiō D-Bus ūtī aut officium D-Bus fierī"
+msgstr "Nōlī cōnārī ministeriō D-Bus ūtī aut ministerium D-Bus fierī"
 
 #: src/main.c:70
 msgid "Toggle window visibility of background service"
-msgstr "Ostende aut cēlā fenestram officiī in occultō operantis"
+msgstr "Ostende aut cēlā fenestram ministeriī in occultō operantis"
 
 #: src/main.c:71
 msgid "Run in daemon mode"
@@ -250,7 +250,7 @@ msgstr "Parvus"
 
 #: src/appfinder-preferences.glade:46
 msgid "Normal"
-msgstr "Mediocris"
+msgstr "Normālis"
 
 #: src/appfinder-preferences.glade:49
 msgid "Large"
@@ -274,7 +274,7 @@ msgstr "Au_xilium"
 
 #: src/appfinder-preferences.glade:167
 msgid "Remember last _selected category"
-msgstr "Mementō catēgorīae novissimē _sēlēctae"
+msgstr "Mementō catēgoriae novissimē _sēlēctae"
 
 #: src/appfinder-preferences.glade:183
 msgid "Always c_enter the window"
@@ -301,7 +301,7 @@ msgid ""
 "Instead of quitting the application when the last window is closed, keep a "
 "running instance to speed up opening new windows. You might want to disable "
 "this to reduce memory usage."
-msgstr "Cum ultima fenestra clauditur, applicātiō operārī pergit. Ita novās fenestrās celerius aperīre potes.Sī haec optiō nōn est āctīva, applicātiō minōre memoriā ūtī potest."
+msgstr "Cum ultima fenestra clauditur, applicātiō operārī pergit. Ita novās fenestrās celerius aperīre potes. Sī haec optiō nōn est āctīva, applicātiō minōre memoriā ūtī potest."
 
 #: src/appfinder-preferences.glade:237
 msgid "Single window"
@@ -365,7 +365,7 @@ msgstr "Cēlā ōrnāmenta fenestrae"
 
 #: src/appfinder-preferences.glade:458
 msgid "Hide window decorations such as title bar and borders."
-msgstr "Cēlā ōrnāmenta fenestrae, velut fasciam titulī et marginēs."
+msgstr "Cēlā ōrnāmenta fenestrae, velut septum titulī et marginēs."
 
 #: src/appfinder-preferences.glade:473
 msgid "Show generic application _names"
@@ -377,7 +377,7 @@ msgstr "Aspectus"
 
 #: src/appfinder-preferences.glade:527
 msgid "C_lear Custom Command History"
-msgstr "_Purgā historiam mandātōrum ad arbitrium"
+msgstr "_Purgā historiam iussōrum ad arbitrium"
 
 #: src/appfinder-preferences.glade:539
 msgid "Clear _Recently Used Items History"
@@ -413,7 +413,7 @@ msgid ""
 "If the type is set to prefix, %s will be replaced with the string after the "
 "pattern, %S with the complete entry text. For regular expressions you can "
 "use \\0 and \\<num>."
-msgstr "Sī genus \"praefīxum\" sēlēctum est, locō %s textus quī post fōrmulam est pōnētur, locō %S autem tōtus textus intrōductus pōnētur. In expressiōnibus rēgulāribus \\0 et \\<num> adhibēre potes."
+msgstr "Sī genus \"praefīxum\" sēlēctum est, locō %s textus quī post fōrmam est pōnētur, locō %S autem tōtus textus intrōductus pōnētur. In expressiōnibus rēgulāribus \\0 et \\<num> adhibēre potes."
 
 #: src/appfinder-preferences.glade:805
 msgid "_Name:"
@@ -421,7 +421,7 @@ msgstr "_Nōmen:"
 
 #: src/appfinder-preferences.glade:818
 msgid "Co_mmand:"
-msgstr "Mandātu_m:"
+msgstr "Iussu_m:"
 
 #: src/appfinder-preferences.glade:833
 msgid "Patte_rn:"
@@ -433,7 +433,7 @@ msgstr "_Genus:"
 
 #: src/appfinder-preferences.glade:860
 msgid "_Save match in command history"
-msgstr "_Servā textum congruentem in historiā mandātōrum"
+msgstr "_Servā textum congruentem in historiā iussōrum"
 
 #: src/appfinder-preferences.glade:914
 msgid "Custom _Actions"
@@ -441,7 +441,7 @@ msgstr "_Āctiōnēs ad arbitrium"
 
 #: data/xfce4-appfinder.desktop.in:11
 msgid "Find and launch applications installed on your system"
-msgstr "Quaere et incipe applicātiōnēs in systemate tuō īnstallātās"
+msgstr "Quaere et incipe applicātiōnēs in systēmate tuō īnstallātās"
 
 #: data/xfce4-appfinder.desktop.in:12
 msgid "program;applications;bookmarks;"
@@ -453,18 +453,18 @@ msgstr "Exsequere Programma…"
 
 #: data/xfce4-run.desktop.in:12
 msgid "Enter a command you want to launch"
-msgstr "Scrībe mandātum quod vīs exsequī"
+msgstr "Scrībe iussum quod vīs exsequī"
 
 #: data/xfce4-run.desktop.in:13
 msgid ""
 "run;command;application;program;finder;search;launcher;everything;spotlight;sherlock;applesearch;unity"
 " dash;krunner;synapse;ulauncher;launchy;gnome "
 "do;pie;apwal;recoll;alfred;quicksilver;tracker;beagle;kupfer;"
-msgstr "run;command;application;program;finder;search;launcher;exsequere;mandātum;applicātiō;programma;quaerere;iaculātor;everything;spotlight;sherlock;applesearch;unity dash;krunner;synapse;ulauncher;launchy;gnome do;pie;apwal;recoll;alfred;quicksilver;tracker;beagle;kupfer;quaesītor;"
+msgstr "run;command;application;program;finder;search;launcher;exsequere;iussum;applicātiō;programma;quaerere;iaculātor;everything;spotlight;sherlock;applesearch;unity dash;krunner;synapse;ulauncher;launchy;gnome do;pie;apwal;recoll;alfred;quicksilver;tracker;beagle;kupfer;quaesītor;"
 
 #: data/org.xfce.xfce4-appfinder.appdata.xml.in:9
 msgid "Application to quickly run applications and commands"
-msgstr "Applicātiō ad applicātiōnēs et mandāta celeriter exsequenda"
+msgstr "Applicātiō ad applicātiōnēs et iussa celeriter exsequenda"
 
 #: data/org.xfce.xfce4-appfinder.appdata.xml.in:13
 msgid ""
@@ -472,4 +472,4 @@ msgid ""
 "on your system and quickly execute commands. It can also be used to quickly "
 "add launchers to the Xfce Panel by dragging an item from the view and drop "
 "it on the panel."
-msgstr "Quaesītor applicātiōnum tibi permittit applicātiōnēs in systemate tuō īnstallātās quaerere et incipere atque mandāta celeriter exsequī.Iaculātōrēs quoque ad tabulam Xfce celeriter addere potes. Trahe rem et in tabulā dēpōne."
+msgstr "Quaesītor applicātiōnum tibi permittit applicātiōnēs in systēmate tuō īnstallātās quaerere et incipere atque iussa celeriter exsequī. Iaculātōrēs quoque ad tabulam Xfce celeriter addere potes. Trahe rem et in tabulā dēpōne."
